@@ -2,10 +2,12 @@ import './Welcome.css';
 import ScanFrame from '../components/ScanFrame';
 import ChestSilhouette from '../components/ChestSilhouette';
 import SprocketStrip from '../components/SprocketStrip';
+import PageBackdrop from '../components/PageBackdrop';
 
 export default function Welcome({ onEnter }) {
   return (
     <div className="welcome">
+      <PageBackdrop variant="welcome" />
       <section className="welcome__hero">
         <div className="welcome__copy">
           <span className="welcome__eyebrow mono">CHEST X-RAY · 14 INDEPENDENT ESTIMATES</span>

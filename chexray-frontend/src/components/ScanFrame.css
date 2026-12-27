@@ -2,11 +2,13 @@
   position: relative;
   background: var(--surface);
   border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
   overflow: hidden;
-  min-height: 320px;
+  min-height: 340px;
   display: flex;
   align-items: center;
   justify-content: center;
+  box-shadow: var(--shadow-card);
 }
 
 .scan-frame__content {
@@ -24,13 +26,13 @@
   width: 18px;
   height: 18px;
   border: 1.5px solid var(--cyan);
-  opacity: 0.7;
+  opacity: 0.75;
   z-index: 2;
 }
-.scan-frame__corner--tl { top: 10px; left: 10px; border-right: none; border-bottom: none; }
-.scan-frame__corner--tr { top: 10px; right: 10px; border-left: none; border-bottom: none; }
-.scan-frame__corner--bl { bottom: 10px; left: 10px; border-right: none; border-top: none; }
-.scan-frame__corner--br { bottom: 10px; right: 10px; border-left: none; border-top: none; }
+.scan-frame__corner--tl { top: 12px; left: 12px; border-right: none; border-bottom: none; }
+.scan-frame__corner--tr { top: 12px; right: 12px; border-left: none; border-bottom: none; }
+.scan-frame__corner--bl { bottom: 12px; left: 12px; border-right: none; border-top: none; }
+.scan-frame__corner--br { bottom: 12px; right: 12px; border-left: none; border-top: none; }
 
 .scan-frame__line {
   position: absolute;
@@ -46,7 +48,7 @@
 .scan-frame__glow {
   position: absolute;
   inset: 0;
-  background: linear-gradient(180deg, transparent 0%, rgba(111, 231, 209, 0.05) 50%, transparent 100%);
+  background: linear-gradient(180deg, transparent 0%, rgba(111, 231, 209, 0.06) 50%, transparent 100%);
   animation: sweep-glow 2.8s ease-in-out infinite;
   z-index: 2;
   pointer-events: none;
@@ -69,11 +71,16 @@
   bottom: 14px;
   left: 50%;
   transform: translateX(-50%);
-  font-size: 0.7rem;
+  font-size: 0.68rem;
   letter-spacing: 0.12em;
   color: var(--text-dim);
+  background: rgba(7, 10, 15, 0.72);
+  border: 1px solid var(--line);
+  padding: 4px 10px;
+  border-radius: 999px;
   z-index: 2;
   text-transform: uppercase;
+  white-space: nowrap;
 }
 
 @media (prefers-reduced-motion: reduce) {

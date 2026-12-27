@@ -219,3 +219,69 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# ==========================================
+# FRONTEND (React / Vite / Node)
+# ==========================================
+node_modules/
+chexray-frontend/dist/
+chexray-frontend/build/
+chexray-frontend/.vite/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Frontend environment files
+chexray-frontend/.env
+chexray-frontend/.env.*
+!chexray-frontend/.env.example
+
+# ==========================================
+# MACHINE LEARNING MODELS
+# ==========================================
+*.pt
+*.pth
+*.h5
+*.hdf5
+*.keras
+*.onnx
+*.safetensors
+*.joblib
+
+# ==========================================
+# DATASETS AND MEDICAL FILES
+# ==========================================
+datasets/
+dataset/
+backend/datasets/
+backend/dataset/
+*.dcm
+*.dicom
+
+# ==========================================
+# DATABASES AND BACKUPS
+# ==========================================
+*.sqlite
+*.sqlite3
+*.db
+*.dump
+*.bak
+backups/
+
+# ==========================================
+# IDE AND OS
+# ==========================================
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==========================================
+# BACKUP FILES
+# ==========================================
+*.bak
+*.bak2
+*.bak3
+*.bak4
+*.bak5

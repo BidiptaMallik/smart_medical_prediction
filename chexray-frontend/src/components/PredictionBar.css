@@ -1,9 +1,9 @@
 .pbar {
   display: grid;
-  grid-template-columns: 150px 1fr 52px;
+  grid-template-columns: 155px 1fr 52px;
   align-items: center;
   gap: 14px;
-  padding: 9px 0;
+  padding: 8px 0;
   opacity: 0;
   animation: bar-in 0.4s ease forwards;
 }
@@ -35,9 +35,10 @@
 }
 
 .pbar__track {
-  height: 6px;
-  background: var(--surface-raised);
+  height: 7px;
+  background: var(--bg-elevated);
   border: 1px solid var(--line);
+  border-radius: 999px;
   position: relative;
   overflow: hidden;
 }
@@ -45,6 +46,7 @@
 .pbar__fill {
   height: 100%;
   width: 0%;
+  border-radius: 999px;
   background: var(--cyan-dim);
   animation: fill-bar 0.7s cubic-bezier(0.16, 1, 0.3, 1) forwards;
 }
@@ -59,12 +61,25 @@
   text-align: right;
 }
 
-.pbar--top .pbar__name { color: var(--text); font-weight: 500; }
-.pbar--top .pbar__fill { background: var(--amber); box-shadow: 0 0 10px -2px var(--amber); }
-.pbar--top .pbar__value { color: var(--amber); }
+.pbar--top .pbar__name {
+  color: var(--text);
+  font-weight: 600;
+}
+
+.pbar--top .pbar__fill {
+  background: linear-gradient(90deg, var(--amber), #f5c18d);
+  box-shadow: 0 0 12px -2px var(--amber);
+}
+
+.pbar--top .pbar__value {
+  color: var(--amber);
+  font-weight: 600;
+}
 
 .pbar--weak .pbar__name,
-.pbar--weak .pbar__value { color: var(--text-faint); }
+.pbar--weak .pbar__value {
+  color: var(--text-faint);
+}
 
 @media (prefers-reduced-motion: reduce) {
   .pbar, .pbar__fill {

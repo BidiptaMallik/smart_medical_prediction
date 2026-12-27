@@ -1,0 +1,592 @@
+/* ==========================================
+   AGENTIC REPORT CONTAINER & HEADER
+   ========================================== */
+
+.agentic-report {
+  margin-top: 48px;
+  padding: 28px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+}
+
+.agentic-report__header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 20px;
+  padding-bottom: 22px;
+  border-bottom: 1px solid var(--line);
+}
+
+.agentic-report__eyebrow {
+  display: inline-block;
+  font-size: 0.68rem;
+  letter-spacing: 0.12em;
+  color: var(--cyan);
+  margin-bottom: 6px;
+}
+
+.agentic-report__title {
+  font-family: var(--font-display);
+  font-size: 1.55rem;
+  font-weight: 600;
+  margin: 0 0 8px;
+  letter-spacing: -0.01em;
+}
+
+.agentic-report__description {
+  margin: 0;
+  color: var(--text-dim);
+  font-size: 0.9rem;
+  line-height: 1.55;
+  max-width: 640px;
+}
+
+.agentic-report__status {
+  flex-shrink: 0;
+  font-size: 0.68rem;
+  letter-spacing: 0.1em;
+  padding: 6px 12px;
+  border-radius: 999px;
+  color: var(--cyan);
+  background: rgba(111, 231, 209, 0.08);
+  border: 1px solid rgba(111, 231, 209, 0.28);
+}
+
+/* ==========================================
+   STRONGEST FINDING BANNER
+   ========================================== */
+
+.agentic-report__finding {
+  margin-top: 22px;
+  padding: 16px 20px;
+  background: linear-gradient(135deg, rgba(240, 168, 104, 0.09), rgba(23, 31, 46, 0.85));
+  border: 1px solid rgba(240, 168, 104, 0.3);
+  border-left: 3px solid var(--amber);
+  border-radius: var(--radius-md);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px 18px;
+}
+
+.agentic-report__finding-label {
+  font-size: 0.68rem;
+  letter-spacing: 0.1em;
+  color: var(--amber);
+}
+
+.agentic-report__finding strong {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  color: var(--text);
+  margin-right: auto;
+}
+
+.agentic-report__finding-count {
+  font-size: 0.78rem;
+  color: var(--text-dim);
+}
+
+/* ==========================================
+   COMPLETE CNN PREDICTION SUMMARY
+   ========================================== */
+
+.agentic-report__predictions {
+  margin: 22px 0;
+  padding: 20px;
+  background: var(--bg-elevated);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+}
+
+.agentic-report__predictions-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.agentic-report__predictions-heading h3 {
+  font-family: var(--font-display);
+  font-size: 1rem;
+  margin: 0;
+}
+
+.agentic-report__prediction-count {
+  color: var(--cyan);
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+  background: rgba(111, 231, 209, 0.08);
+  border: 1px solid rgba(111, 231, 209, 0.22);
+  padding: 3px 9px;
+  border-radius: 999px;
+}
+
+.agentic-report__prediction-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.agentic-report__prediction-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 14px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+}
+
+.agentic-report__prediction-card--top {
+  border-color: rgba(111, 231, 209, 0.5);
+  background: rgba(111, 231, 209, 0.05);
+  box-shadow: inset 3px 0 0 var(--cyan);
+}
+
+.agentic-report__prediction-name {
+  color: var(--text);
+  font-size: 0.84rem;
+  overflow-wrap: anywhere;
+}
+
+.agentic-report__prediction-score {
+  color: var(--cyan);
+  font-family: var(--font-mono);
+  font-size: 0.84rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.agentic-report__prediction-note {
+  color: var(--text-faint);
+  font-size: 0.76rem;
+  line-height: 1.5;
+  margin: 12px 0 0;
+}
+
+/* ==========================================
+   REPORT GENERATION FORM
+   ========================================== */
+
+.agentic-report__form {
+  margin-top: 24px;
+  padding: 22px;
+  background: var(--bg-elevated);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.agentic-report__field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.agentic-report__field label {
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.agentic-report__field select,
+.agentic-report__field textarea {
+  width: 100%;
+  background: var(--surface);
+  border: 1px solid var(--line-bright);
+  border-radius: var(--radius-sm);
+  color: var(--text);
+  padding: 11px 13px;
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+  line-height: 1.55;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.agentic-report__field textarea {
+  resize: vertical;
+  min-height: 96px;
+}
+
+.agentic-report__field select:focus,
+.agentic-report__field textarea:focus {
+  outline: none;
+  border-color: var(--cyan);
+  box-shadow: 0 0 0 3px rgba(111, 231, 209, 0.12);
+}
+
+.agentic-report__privacy-note {
+  margin: 0;
+  font-size: 0.78rem;
+  line-height: 1.5;
+  color: var(--text-faint);
+}
+
+.agentic-report__button {
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: var(--cyan);
+  color: #061311;
+  border: none;
+  border-radius: var(--radius-sm);
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 0.92rem;
+  padding: 12px 22px;
+  cursor: pointer;
+  box-shadow: 0 8px 20px -8px rgba(111, 231, 209, 0.5);
+  transition: transform 0.15s ease, filter 0.15s ease, opacity 0.15s ease;
+}
+
+.agentic-report__button:hover:not(:disabled) {
+  transform: translateY(-1px);
+  filter: brightness(1.06);
+}
+
+.agentic-report__button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+/* ==========================================
+   ERROR & LOADING STATES
+   ========================================== */
+
+.agentic-report__error {
+  margin-top: 18px;
+  padding: 14px 16px;
+  background: rgba(240, 109, 88, 0.1);
+  border: 1px solid rgba(240, 109, 88, 0.35);
+  border-left: 3px solid var(--danger);
+  border-radius: var(--radius-sm);
+  color: #fca5a5;
+  font-size: 0.88rem;
+  line-height: 1.5;
+}
+
+.agentic-report__loading {
+  margin-top: 22px;
+  padding: 20px 22px;
+  background: rgba(111, 231, 209, 0.05);
+  border: 1px solid rgba(111, 231, 209, 0.25);
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.agentic-report__loading-indicator {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  border: 2.5px solid rgba(111, 231, 209, 0.2);
+  border-top-color: var(--cyan);
+  animation: agentic-spin 0.9s linear infinite;
+  flex-shrink: 0;
+}
+
+@keyframes agentic-spin {
+  to { transform: rotate(360deg); }
+}
+
+.agentic-report__loading strong {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 0.98rem;
+  color: var(--text);
+  margin-bottom: 4px;
+}
+
+.agentic-report__loading p {
+  margin: 0;
+  color: var(--text-dim);
+  font-size: 0.85rem;
+  line-height: 1.5;
+}
+
+/* ==========================================
+   AI AGENT OUTPUT SECTIONS
+   ========================================== */
+
+.agentic-report__results {
+  margin-top: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.agentic-report__results-heading,
+.agentic-report__final-heading {
+  padding: 20px 22px;
+  background: linear-gradient(135deg, rgba(111, 231, 209, 0.08), var(--bg-elevated));
+  border: 1px solid rgba(111, 231, 209, 0.25);
+  border-left: 3px solid var(--cyan);
+  border-radius: var(--radius-md);
+}
+
+.agentic-report__results-heading h3,
+.agentic-report__final-heading h3 {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  margin: 4px 0 8px;
+}
+
+.agentic-report__results-heading p,
+.agentic-report__final-heading p {
+  color: var(--text-dim);
+  font-size: 0.88rem;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.agentic-report__section {
+  background: var(--bg-elevated);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: 0 8px 24px -14px rgba(0, 0, 0, 0.6);
+}
+
+.agentic-report__section--main {
+  border-color: rgba(111, 231, 209, 0.32);
+}
+
+.agentic-report__section--research {
+  border-color: rgba(148, 163, 184, 0.24);
+}
+
+.agentic-report__section--safety {
+  border-color: rgba(111, 231, 209, 0.2);
+}
+
+.agentic-report__section--warnings {
+  border-color: rgba(240, 168, 104, 0.36);
+  background: rgba(240, 168, 104, 0.03);
+}
+
+.agentic-report__section-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 20px;
+  background: rgba(255, 255, 255, 0.02);
+  border-bottom: 1px solid var(--line);
+}
+
+.agentic-report__section--warnings .agentic-report__section-head {
+  background: rgba(240, 168, 104, 0.07);
+  border-bottom-color: rgba(240, 168, 104, 0.22);
+}
+
+.agentic-report__section-head h4 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.02rem;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.agentic-report__section-tag {
+  font-size: 0.64rem;
+  letter-spacing: 0.1em;
+  padding: 3px 9px;
+  border-radius: 999px;
+  color: var(--cyan);
+  background: rgba(111, 231, 209, 0.08);
+  border: 1px solid rgba(111, 231, 209, 0.22);
+  white-space: nowrap;
+}
+
+.agentic-report__section--warnings .agentic-report__section-tag {
+  color: var(--amber);
+  background: rgba(240, 168, 104, 0.1);
+  border-color: rgba(240, 168, 104, 0.3);
+}
+
+.agentic-report__section-content {
+  padding: 20px;
+}
+
+/* ==========================================
+   PATIENT APPROVAL SECTION
+   ========================================== */
+
+.agentic-report__approval {
+  margin-top: 8px;
+  padding: 22px;
+  background: var(--bg-elevated);
+  border: 1px solid var(--line-bright);
+  border-left: 3px solid var(--cyan);
+  border-radius: var(--radius-md);
+}
+
+.agentic-report__approval h3 {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  margin: 4px 0 8px;
+}
+
+.agentic-report__approval > p {
+  color: var(--text-dim);
+  font-size: 0.87rem;
+  line-height: 1.6;
+  margin: 0 0 18px;
+}
+
+.agentic-report__approval-check {
+  display: flex;
+  gap: 11px;
+  align-items: flex-start;
+  padding: 12px 14px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  color: var(--text-dim);
+  font-size: 0.84rem;
+  line-height: 1.6;
+  margin: 18px 0;
+  cursor: pointer;
+}
+
+.agentic-report__approval-check input {
+  margin-top: 4px;
+  accent-color: var(--cyan);
+  flex-shrink: 0;
+}
+
+.agentic-report__approval .agentic-report__button {
+  width: 100%;
+}
+
+/* ==========================================
+   FINAL ACTIONS & DISCLAIMER
+   ========================================== */
+
+.agentic-report__final-actions {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 6px;
+}
+
+.agentic-report__ghost {
+  background: var(--surface-raised);
+  border: 1px solid var(--line-bright);
+  border-radius: var(--radius-sm);
+  color: var(--text-dim);
+  padding: 11px 18px;
+  font-size: 0.86rem;
+  cursor: pointer;
+  font-family: inherit;
+  transition: color 0.15s ease, border-color 0.15s ease;
+}
+
+.agentic-report__ghost:hover:not(:disabled) {
+  color: var(--text);
+  border-color: var(--cyan);
+}
+
+.agentic-report__ghost:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.agentic-report__disclaimer {
+  margin-top: 26px;
+  padding: 14px 18px;
+  background: rgba(148, 163, 184, 0.04);
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--line-bright);
+  border-radius: var(--radius-sm);
+  color: var(--text-faint);
+  font-size: 0.78rem;
+  line-height: 1.6;
+}
+
+.agentic-report__disclaimer strong {
+  color: var(--text-dim);
+}
+
+/* ==========================================
+   RESPONSIVE DESIGN
+   ========================================== */
+
+@media (max-width: 720px) {
+  .agentic-report {
+    padding: 18px;
+  }
+
+  .agentic-report__header {
+    flex-direction: column;
+  }
+
+  .agentic-report__prediction-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .agentic-report__predictions-heading,
+  .agentic-report__section-head {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .agentic-report__section-content {
+    padding: 16px;
+  }
+
+  .agentic-report__approval {
+    padding: 16px;
+  }
+
+  .agentic-report__final-actions {
+    justify-content: stretch;
+  }
+
+  .agentic-report__ghost,
+  .agentic-report__button {
+    width: 100%;
+  }
+}
+
+
+/* Seven individual agent output boxes */
+.agentic-report__agent-grid {
+  columns: 2;
+  column-gap: 16px;
+  margin-top: 20px;
+}
+
+.agentic-report__agent-grid .agentic-report__section {
+  display: inline-block;
+  width: 100%;
+  min-width: 0;
+  margin: 0 0 16px;
+  break-inside: avoid;
+}
+
+.agentic-report__agent-grid .agentic-report__section--main {
+  column-span: all;
+}
+
+@media (max-width: 760px) {
+  .agentic-report__agent-grid {
+    columns: 1;
+  }
+
+  .agentic-report__agent-grid .agentic-report__section--main {
+    column-span: none;
+  }
+}

@@ -1,19 +1,28 @@
 @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap');
 
 :root {
-  --bg: #0A0D12;
-  --surface: #12161D;
-  --surface-raised: #1B212B;
-  --line: #232B37;
-  --line-bright: #34404F;
-  --text: #ECF1F6;
-  --text-dim: #8996A6;
-  --text-faint: #4E5967;
-  --cyan: #6FE7D1;
-  --cyan-dim: #3E7A70;
-  --amber: #F0A868;
-  --amber-dim: #7A5A38;
-  --danger: #E8664F;
+  --bg: #050811;
+  --bg-elevated: #0B1120;
+  --surface: #0F172A;
+  --surface-raised: #16213A;
+  --line: rgba(148, 163, 184, 0.14);
+  --line-bright: rgba(148, 163, 184, 0.3);
+  --text: #F1F5F9;
+  --text-dim: #94A3B8;
+  --text-faint: #64748B;
+  --cyan: #5EEAD4;
+  --cyan-dim: #0F766E;
+  --sky: #38BDF8;
+  --violet: #A78BFA;
+  --cyan-glow: rgba(94, 234, 212, 0.16);
+  --amber: #FBBF24;
+  --amber-dim: #92400E;
+  --danger: #FB7185;
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --shadow-card: 0 16px 40px -14px rgba(2, 6, 23, 0.72);
 
   --font-display: 'Space Grotesk', sans-serif;
   --font-body: 'Inter', sans-serif;
@@ -30,11 +39,23 @@ html, body {
 }
 
 body {
-  background: var(--bg);
+  background-color: var(--bg);
+  background-image:
+    radial-gradient(ellipse 80% 55% at 15% -10%, rgba(94, 234, 212, 0.11), transparent 60%),
+    radial-gradient(ellipse 65% 50% at 88% 8%, rgba(56, 189, 248, 0.09), transparent 55%),
+    radial-gradient(ellipse 70% 50% at 50% 110%, rgba(167, 139, 250, 0.08), transparent 60%);
+  background-size: 140% 140%;
+  animation: bg-breathe 16s ease-in-out infinite alternate;
+  background-attachment: fixed;
   color: var(--text);
   font-family: var(--font-body);
   -webkit-font-smoothing: antialiased;
   overflow-x: hidden;
+}
+
+@keyframes bg-breathe {
+  0% { background-position: 0% 0%, 100% 0%, 50% 100%; }
+  100% { background-position: 18% 12%, 82% 18%, 45% 88%; }
 }
 
 #root {
@@ -52,6 +73,25 @@ button {
 ::selection {
   background: var(--cyan-dim);
   color: var(--text);
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--surface-raised);
+  border-radius: 4px;
+  border: 1px solid var(--line);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--line-bright);
 }
 
 @media (prefers-reduced-motion: reduce) {
